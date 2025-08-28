@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Young+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Young Serif", serif;
+  --font-outfit: "Outfit", sans-serif;
+
+  --color-rose-800: oklch(0.4117 0.1206 355.07);
+  --color-rose-50: oklch(0.9834 0.01 345.41);
+
+  --color-stone-900: oklch(0.3036 0.0056 56.18);
+  --color-stone-600: oklch(0.459 0.0185 67.34);
+  --color-stone-150: oklch(0.9006 0.0105 67.69);
+  --color-stone-100: oklch(0.9293 0.0242 67.52);
+
+  --color-brown-800: oklch(0.4672 0.0919 38.33);
+
+  --text-present-1: 40px/100% var(--font-serif);
+  --text-present-2: 28px/100% var(--font-serif);
+  --text-present-3: 20px/100% var(--font-outfit);
+  --text-present-4: 16px/150% var(--font-outfit);
+}
+
+@utility text-present-1 {
+  font: var(--text-present-1);
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+@utility text-present-2 {
+  font: var(--text-present-2);
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+@utility text-present-3 {
+  font: var(--text-present-3);
+  font-weight: 600;
+  letter-spacing: 0px;
+}
+@utility text-present-4 {
+  font: var(--text-present-4);
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+@utility text-present-4-bold {
+  font: var(--text-present-4);
+  font-weight: 700;
+  letter-spacing: 0px;
+}
